@@ -18,7 +18,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | ---
 Zhiyin | AI, Systems | Ping me and I can code it up for u | Product Management | Design
 Jeanette | Skills | Personal Traits | Desired Growth | Weaknesses
-Kevin | Skills | Personal Traits | Desired Growth | Weaknesses
+Kevin | UI/UX, Design | Personality hire | UI/UX, Design | Weaknesses
 Grace | Skills | Personal Traits | Desired Growth | Weaknesses
 
 ## Team Communication
