@@ -9,7 +9,7 @@ We're so excited to have you join the team! ❤️
 We’re building [**TODO: product name**], [TODO: define the project in 1 sentence]. [TODO: elaborate on the project functionality and vision]
 
 ## Our Team
-|<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/ZhiyinLinPhoto.jpeg" height="100"/>|TODO|TODO|TODO|
+|<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/ZhiyinLinPhoto.jpeg" height="100"/>|TODO|<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/kevin song pic.jpg" height="100"/>|TODO|
 |:--:|:--:|:--:|:--:|
 |Zhiyin|Jeanette|Kevin|Grace|
 
