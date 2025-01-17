@@ -10,7 +10,7 @@ We’re building [**TODO: product name**], [TODO: define the project in 1 senten
 
 ## Our Team
 |<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/ZhiyinLinPhoto.jpeg" height="100"/>|TODO|<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/kevin song pic.jpg" height="100"/>|TODO|<img src="https://github.com/ZhiyinL/cs194/blob/main/photos/Xu_Sidra.jpg" height="100"/>|
-|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--:|:--:|
 |Zhiyin|Jeanette|Kevin|Grace|Sidra|
 
 ## Team Member Matrix
